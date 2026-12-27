@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**rabiashk92/rabiashk92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rabia Shaikh 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Aspiring Java Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BS Computer Science student at Sukkur IBA University, passionate about software development and learning new technologies.
+
+- 🎓 Currently pursuing BS Computer Science (6th Semester)
+- 💻 Interested in Java Development and Backend Engineering
+- 🌱 Currently strengthening my Java, OOP and DSA skills
+- 🚀 Building projects and exploring software development
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, C++, Python, JavaScript
+- **Core Concepts:** OOP, Data Structures & Algorithms
+- **Database:** SQL, MySQL
+- **Development:** JDBC, Java Swing, HTML, CSS, Node.js
+- **Design:** Adobe Photoshop, Adobe Illustrator
+
+### 📂 Featured Projects
+
+**1. PlantCare AI**
+- AI-assisted plant disease detection using Python and Machine Learning.
+- Integrated a Gemini AI agent.
+
+**2. Parser Visualizer 3D**
+- A visual project exploring compiler construction and parser phases.
+
+### 📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]
+- Email: rabia.shk26@gmail.com
+
+---
+⭐ Thanks for visiting my profile!
